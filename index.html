@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Critter Kitchen</title>
+  <meta name="description" content="A cozy restaurant automation game with animal customers.">
+  <meta name="theme-color" content="#fdf6ec">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Critter Kitchen">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header id="top">
+      <button id="btnRest" class="pill" aria-label="Restaurants">
+        <span id="restEmoji">🏠</span>
+        <span class="restInfo"><span id="restName">Critter Kitchen</span><span id="restStars"></span></span>
+        <span class="caret">▾</span>
+      </button>
+      <div id="coins" class="pill">🪙 <span id="coinVal">0</span></div>
+      <button id="btnSettings" class="pill icon" aria-label="Settings">⚙️</button>
+    </header>
+    <div id="ticker"></div>
+    <main id="stage">
+      <canvas id="cv"></canvas>
+      <div id="hint"></div>
+    </main>
+    <div id="palette" hidden>
+      <div id="paletteItems"></div>
+    </div>
+    <nav id="bottom">
+      <button data-act="play" class="tab active"><span>🧑‍🍳</span>Cook</button>
+      <button data-act="build" class="tab"><span>🛠️</span>Build</button>
+      <button data-act="menu" class="tab"><span>📖</span>Menu</button>
+      <button data-act="upg" class="tab"><span>⬆️</span>Upgrades</button>
+    </nav>
+  </div>
+
+  <div id="sheet" class="sheet-wrap" hidden>
+    <div class="sheet">
+      <div class="sheet-head"><h2 id="sheetTitle"></h2><button id="sheetClose" class="x" aria-label="Close">✕</button></div>
+      <div id="sheetBody" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <div id="pop" hidden></div>
+  <div id="toast"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
